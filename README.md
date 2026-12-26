@@ -1,4 +1,4 @@
-# Codeforces Solutions
+# Codeforces Grinding
 
 This is where I keep my Codeforces solutions, written in Python. I solve problems daily and add them here, grouped by the day I solved them. Every problem has its rating, a short note on my approach, and how I handled the edge cases.
 
