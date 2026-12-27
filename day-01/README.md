@@ -18,3 +18,13 @@
 - The count goes back to 0 when the team changes, but only if it is still below 6. A dangerous run in the middle of the string is not lost when the team changes after it.
 - The loop stops one position before the end, so `inp[i+1]` never goes out of range.
 - With a single player the loop does not run at all, and the answer is NO.
+
+### First attempt (buggy)
+
+[96A_Football_buggy.py](96A_Football_buggy.py) gives wrong answers. I keep it here to remember what went wrong:
+
+- **Checks too late:** the counts are only compared with 7 after the loop ends, and a team change resets them. A dangerous run that ends before the last player is lost, so `00000001` gives NO instead of YES.
+- **Counts the second player twice:** `inp[1]` is counted before the loop and again when the loop starts at 1. So `0111111`, with only six 1s in a row, gives YES instead of NO.
+- **Single player:** `inp[1]` doesn't exist when there is only one player, so the program crashes.
+
+**What I changed in the accepted version:** I count matching neighbours instead of players, start from the first player, and keep the count once it reaches 6.
