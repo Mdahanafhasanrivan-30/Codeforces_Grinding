@@ -10,6 +10,7 @@ Codeforces profile: [Rivan404](https://codeforces.com/profile/Rivan404)
 |---|---|---|---|---|
 | 01 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | [4A_Watermelon.py](day-01/4A_Watermelon.py) | [Approach](day-01/README.md#4a---watermelon) |
 | 01 | [96A - Football](https://codeforces.com/problemset/problem/96/A) | 900 | [96A_Football.py](day-01/96A_Football.py) | [Approach](day-01/README.md#96a---football) |
+| 02 | [2280A - Are They the Same?](https://codeforces.com/problemset/problem/2280/A) | 1000 | [2280A_Are_They_the_Same.py](day-02/2280A_Are_They_the_Same.py) | [Approach](day-02/README.md#2280a---are-they-the-same) |
 
 ## Structure
 
